@@ -4,6 +4,7 @@
 * Fixed the incorrect time on Time Display.
 * Fixed bugs related to sitting down on [Bench](Bench).
 * Added Automatic Platform Gates (Tianjin).
-* Added Metal Pole (Line 9).
 * Added Automatic Platform Gates (Tianjin, Line 9).
+* Added Platform Screen Doors (Tianjin, Line 9).
+* Added Metal Pole (Line 9).
 * Now PSD (Tianjin), APG (Tianjin), and APG (Tianjin, Line 9) will display route maps at the terminal station.
