@@ -8,4 +8,5 @@
 * Added Automatic Platform Gates (Tianjin, Line 9).
 * Added Platform Screen Doors (Tianjin, Line 9).
 * Added Metal Pole (Line 9).
+* Added High Speed Repeater.
 * Now PSD (Tianjin), APG (Tianjin), and APG (Tianjin, Line 9) will display route maps at the terminal station.
