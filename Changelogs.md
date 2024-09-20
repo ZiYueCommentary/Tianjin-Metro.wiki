@@ -9,4 +9,5 @@
 * Added Platform Screen Doors (Tianjin, Line 9).
 * Added Metal Pole (Line 9).
 * Added High Speed Repeater.
+* Fixed the "Bound For" sign out-of-width bug.
 * Now PSD (Tianjin), APG (Tianjin), and APG (Tianjin, Line 9) will display route maps at the terminal station.
