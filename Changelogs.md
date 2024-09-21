@@ -7,6 +7,7 @@
 * Added Platform Screen Doors (Tianjin, Line 9).
 * Added Metal Pole (Line 9).
 * Added High Speed Repeater.
+* Added Metal Detection Door.
 * Fixed the incorrect time on Time Display.
 * Fixed Railway Sign (Wall), Railway Sign (Wall, Double), and Railway Sign (Wall, Big) are break automatically when blocks near the end are updated.
 * Fixed bugs related to sitting down on [Bench](Bench).
