@@ -1,6 +1,7 @@
 ## 1.0.0-beta-2
 
 * Added compatibility with MTR 4.0.0-beta-9.
+* Added translations for MTR mod until they are embedded in MTR mod.
 * Added "[Prevent Block Falling](Prevent-block-falling)" gamerule.
 * Added Automatic Platform Gates (Tianjin).
 * Added Automatic Platform Gates (Tianjin, Line 9).
@@ -12,4 +13,5 @@
 * Fixed Railway Sign (Wall), Railway Sign (Wall, Double), and Railway Sign (Wall, Big) are break automatically when blocks near the end are updated.
 * Fixed bugs related to sitting down on [Bench](Bench).
 * Fixed the "Bound For" sign out-of-width bug.
+* Changed icons of Station Name Plate, Station Name (Entrance, Tianjin, Pinyin) and Station Name (Entrance, Tianjin, Line 9, Pinyin).
 * Now PSD (Tianjin), APG (Tianjin), and APG (Tianjin, Line 9) will display route maps at the terminal station.
