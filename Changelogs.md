@@ -1,3 +1,8 @@
+## 1.0.0-beta-2-hotfix-1
+
+* Added compatibility with MTR 4.0.0-beta-10.
+* Fixed the rendering issue of the Tianjin Exit Letter sign.
+
 ## 1.0.0-beta-2
 
 * Added compatibility with MTR 4.0.0-beta-9.
