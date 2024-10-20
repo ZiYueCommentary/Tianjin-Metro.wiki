@@ -1,3 +1,7 @@
+## 1.0.0-beta-3
+
+* Added "Train To" and "Cross Line Train To" signs.
+
 ## 1.0.0-beta-2-hotfix-1
 
 * Added compatibility with MTR 4.0.0-beta-10.
