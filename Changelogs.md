@@ -2,6 +2,12 @@
 
 * Added "Train To" and "Cross Line Train To" signs.
 
+## 1.0.0-beta-2-hotfix-3
+
+* Added compatibility with MTR 4.0.0-beta-13.
+* Fixed unrunnable Forge server-side mod.
+* Removed translations for MTR mod.
+
 ## 1.0.0-beta-2-hotfix-2
 
 * Added compatibility with MTR 4.0.0-beta-11.
