@@ -1,6 +1,7 @@
 ## 1.0.0-beta-3
 
-* Added "Train To" and "Cross Line Train To" signs.
+* Added many signs.
+* Added Station Name (Entrance, Tianjin, Jinjing Line) and Station Name (Entrance, Tianjin, Jinjing Line, Pinyin).
 
 ## 1.0.0-beta-2-hotfix-3
 
