@@ -2,6 +2,7 @@
 
 * Added many signs.
 * Added Station Name (Entrance, Tianjin, Jinjing Line) and Station Name (Entrance, Tianjin, Jinjing Line, Pinyin).
+* Fixed Station Name Plate cannot display properly after rejoining the save.
 
 ## 1.0.0-beta-2-hotfix-3
 
