@@ -4,6 +4,7 @@
 * Added Station Name (Entrance, Tianjin, Jinjing Line) and Station Name (Entrance, Tianjin, Jinjing Line, Pinyin).
 * Added Platform (Tianjin, Line 11).
 * Added "Security Check" Sign.
+* Rotated the station names on the route maps of Platform Doors (Tianjin).
 * Fixed Station Name Plate cannot display properly after rejoining the save.
 * Various optimization.
 
