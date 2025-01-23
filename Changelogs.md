@@ -6,6 +6,7 @@
 * Added "Security Check" Sign.
 * Rotated the station names on the route maps of Platform Doors (Tianjin).
 * Fixed Station Name Plate cannot display properly after rejoining the save.
+* Fixed some railway signs cannot be saved properly.
 * Various optimization.
 
 ## 1.0.0-beta-2-hotfix-3
