@@ -1,3 +1,9 @@
+## 1.0.0-beta-3-hotfix-1
+
+* Added compatibility with MTR 4.0.0-beta-14.
+* Fixed missing texture on Platform (Tianjin, Line 11).
+* Fixed Railway Sign (Wall, Double) cannot save some signs properly.
+
 ## 1.0.0-beta-3
 
 * Added many signs.
