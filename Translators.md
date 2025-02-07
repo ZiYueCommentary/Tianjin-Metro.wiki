@@ -13,3 +13,7 @@ Sort by language added time and contribution counts of translators.
 ## Japanese
 
 * [CinderaceOTS](https://weblate.ziyuesinicization.site/user/ShimajiroOTS/)
+
+## Slovak
+
+* [Boris Keladen](https://weblate.ziyuesinicization.site/user/vetacez/)
