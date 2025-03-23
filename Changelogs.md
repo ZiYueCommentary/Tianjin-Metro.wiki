@@ -1,8 +1,10 @@
 ## 1.0.0-beta-4
 
+* Added compatibility with MTR 4.0.0-beta-16.
 * Added config for rotating the station names on the route maps.
 * Added "Station Navigator".
 * Added "Station Name Projector (Line 1)".
+* Added Platform Screen Doors (Tianjin, Jinjing Line).
 
 ## 1.0.0-beta-3-hotfix-1
 
