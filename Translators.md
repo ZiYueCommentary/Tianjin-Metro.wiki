@@ -16,4 +16,5 @@ Sort by language added time and contribution counts of translators.
 
 ## Slovak
 
+* [Miso Horalka](https://weblate.ziyuesinicization.site/user/Sekundovelepidlo2525/)
 * [Boris Keladen](https://weblate.ziyuesinicization.site/user/vetacez/)
