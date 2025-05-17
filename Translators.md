@@ -8,6 +8,7 @@ Sort by language added time and contribution counts of translators.
 
 ## German
 
+* [Steven Ohms](https://weblate.ziyuesinicization.site/user/StevenO/)
 * [Jonas](https://weblate.ziyuesinicization.site/user/Losti/)
 
 ## Japanese
@@ -18,3 +19,12 @@ Sort by language added time and contribution counts of translators.
 
 * [Miso Horalka](https://weblate.ziyuesinicization.site/user/Sekundovelepidlo2525/)
 * [Boris Keladen](https://weblate.ziyuesinicization.site/user/vetacez/)
+
+## Portuguese
+
+* [recex](https://weblate.ziyuesinicization.site/user/recex/)
+* [Digo](https://weblate.ziyuesinicization.site/user/digo2205/)
+
+## French
+
+* [Le confiné](https://weblate.ziyuesinicization.site/user/le_confine/)
