@@ -1,3 +1,19 @@
+## 1.0.0-beta-5
+
+* Now Tianjin Metro requires Cloth Config API to open its config screen.
+* Now hidden-routes will not be displayed on Tianjin route maps.
+* Now Station Name Entrance Tianjin use nearby style when placing.
+* Now Station Name Projector supports rendering with custom color.
+* Fixed crashing when exiting the config screen which opened from the game main menu.
+* Fixed Station Navigator route config screen cannot be open in Forge.
+* Added "Disable dynamic textures" config.
+* Added "Disable train rendering" config.
+* Added "Time Display (Even)".
+* Added "Automatic Platform Gates (Tianjin, Line 1)".
+* Added "No Entering Sign".
+* Added "Ceiling (Tianjin)" and its variants.
+* Various optimizations.
+
 ## 1.0.0-beta-4
 
 * Added compatibility with MTR 4.0.0-beta-16.
