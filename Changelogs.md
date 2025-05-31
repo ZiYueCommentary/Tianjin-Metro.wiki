@@ -1,5 +1,6 @@
 ## 1.0.0-beta-5
 
+* Added compatibility with MTR 4.0.0-prerelease.2.
 * Now Tianjin Metro requires Cloth Config API to open its config screen.
 * Now hidden-routes will not be displayed on Tianjin route maps.
 * Now Station Name Entrance Tianjin use nearby style when placing.
