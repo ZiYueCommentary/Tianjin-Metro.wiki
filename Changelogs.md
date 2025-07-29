@@ -1,3 +1,13 @@
+## 1.0.0
+
+* Fixed broken languages.
+* Added "Station Sign" and "Station Sign (Line 9)".
+* Added "Trash Can".
+* Added "Route Map (Line 9)".
+* Added "Station Name Sign (Tianjin)".
+* Added "Passenger Information Display System (Tianjin)".
+* Added advertisement system.
+
 ## 1.0.0-prerelease-1
 
 * Changed model of APG Glass End (Tianjin, Line 1).
