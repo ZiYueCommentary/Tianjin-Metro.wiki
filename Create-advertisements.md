@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> 中文教程：[《PIDS 广告追加教程》](https://forum.ziyuesinicization.site/d/176)
+
 **Passenger Information Display System (Tianjin)** supports customizing the advertisements which display on the right. For creating your own advertisements, you need to add the config file to your resource pack.
 
 ## Glossary
