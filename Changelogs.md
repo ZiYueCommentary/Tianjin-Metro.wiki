@@ -1,3 +1,13 @@
+## 1.0.1
+
+* Fixed the wrong route color on Station Name (Tianjin) and Route Map (Line 9).
+* Fixed PIDS (Tianjin) crashes when the advertisement categories are invalid.
+* Fixed config screen cannot be open in Forge.
+* Fixed PIDS (Tianjin) stop rendering when two categories render at the same time.
+* Fixed interchanges render may causing index-out-of-bounds exception on Route Map (Line 9), PSD (Line 9), and APG (Line 1).
+* Fixed Route Map (Line 9) causing index-out-of-bounds exception when the interchange list is too long.
+* Optimized station name rendering of PSD (Line 9).
+
 ## 1.0.0
 
 * Fixed broken languages.
