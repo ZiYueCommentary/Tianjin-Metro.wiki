@@ -1,3 +1,8 @@
+## 1.0.2
+
+* Fixed dynamic texture causing index-out-of-bounds exception.
+* Added dynamic texture max size config option.
+
 ## 1.0.1
 
 * Fixed the wrong route color on Station Name (Tianjin) and Route Map (Line 9).
