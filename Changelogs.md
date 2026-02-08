@@ -1,3 +1,13 @@
+## 1.1.0
+
+* **Now Tianjin Metro requires Java 16 to run.**
+* Fixed Route Map Plate's fixed text size affected by texture resolution.
+* Added "Duplicate settings to other sidings" in the siding config screen.
+* Added "playerDetectRange" gamerule for "Player Detector".
+* Added "Smoke Alarm" block and "smokeAlarmRange" gamerule.
+* Added custom color mosaic tile block, slab, and stairs.
+* Added "PIDS Tianjin Single".
+
 ## 1.0.2
 
 * Fixed dynamic texture causing index-out-of-bounds exception.
