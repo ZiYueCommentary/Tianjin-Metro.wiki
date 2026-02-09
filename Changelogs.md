@@ -1,6 +1,6 @@
 ## 1.1.0
 
-* **Now Tianjin Metro requires Java 16 to run.**
+* **Now Tianjin Metro requires Java 17 to run.**
 * Fixed Route Map Plate's fixed text size affected by texture resolution.
 * Added "Duplicate settings to other sidings" in the siding config screen.
 * Added "playerDetectRange" gamerule for "Player Detector".
