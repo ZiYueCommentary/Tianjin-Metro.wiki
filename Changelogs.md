@@ -1,3 +1,10 @@
+## 1.1.1
+
+* Now Railway Sign Walls can be placed on the ground.
+* Fixed PIDS Tianjin Single breaks the wrong block when broken.
+* Added link support for PIDS Tianjin, can be opened with a right click.
+* Various optimizations.
+
 ## 1.1.0
 
 * **Now Tianjin Metro requires Java 17 to run.**
