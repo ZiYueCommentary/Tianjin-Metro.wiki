@@ -25,15 +25,18 @@
         "advertisements": [
             {
                 "image": "tjmetro:advertisements/banner.png",
-                "text": "advertisement.tjmetro.banner"
+                "text": "advertisement.tjmetro.banner",
+                "url": null
             },
             {
                 "image": "tjmetro:advertisements/weblate.png",
-                "text": "advertisement.tjmetro.weblate"
+                "text": "advertisement.tjmetro.weblate",
+                "url": "https://weblate.ziyuesinicization.site/engage/tianjin-metro/"
             },
             {
                 "image": "tjmetro:advertisements/bde.png",
-                "text": "advertisement.tjmetro.bde"
+                "text": "advertisement.tjmetro.bde",
+                "url": "https://modrinth.com/mod/bde"
             }
         ]
     }
@@ -52,3 +55,4 @@
 
 * "image" is the image that shows on PIDS. Requires a [resource location](https://minecraft.wiki/w/Resource_location). **The aspect ratio of images should be 1.82.** The recommended resolution is 512*281.
 * "text" is the text that scrolling on PIDS. You can set it as a literal text or a translation key.
+* "url" is a link that can be opened when the player clicks the PIDS. If the advertisement has no link, remove this key or set as `null`, or leave an empty string.
