@@ -1,6 +1,7 @@
 ## 1.1.1
 
 * Now Railway Sign Walls can be placed on the ground.
+* Now you can use Wrench to toggle font of Railway Sign Walls.
 * Fixed PIDS Tianjin Single breaks the wrong block when broken.
 * Added link support for PIDS Tianjin, can be opened with a right click.
 * Various optimizations.
