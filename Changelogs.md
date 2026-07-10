@@ -4,6 +4,9 @@
 * Now you can use Wrench to toggle font of Railway Sign Walls.
 * Fixed PIDS Tianjin Single breaks the wrong block when broken.
 * Added link support for PIDS Tianjin, can be opened with a right click.
+* Added "Duplicate" to the route edit screen.
+* Added "Automatic Platform Gates (Single)" and "Platform Screen Doors (Single)".
+* Added "Disable filters" config.
 * Various optimizations.
 
 ## 1.1.0
