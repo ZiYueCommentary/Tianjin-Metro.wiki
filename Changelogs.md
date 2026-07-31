@@ -1,3 +1,9 @@
+## 1.1.2
+
+* Fixed the wrong rendering when Metal Pole placed below a full cube.
+* Fixed Railway Sign crashes the game when interacted with up or down direction.
+* Fixed Tianjin Railway Sign can't use Wrench to interact.
+
 ## 1.1.1
 
 * Now Railway Sign Walls can be placed on the ground.
