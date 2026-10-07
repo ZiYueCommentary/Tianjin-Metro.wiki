@@ -8,6 +8,7 @@ Sort by language added time and contribution counts of translators.
 
 ## German
 
+* [Amelia1](https://weblate.ziyuesinicization.site/user/Amelia1/)
 * [Steven Ohms](https://weblate.ziyuesinicization.site/user/StevenO/)
 * [Jonas](https://weblate.ziyuesinicization.site/user/Losti/)
 
