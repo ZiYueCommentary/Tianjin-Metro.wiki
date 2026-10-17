@@ -1,0 +1,138 @@
+.. image:: https://weblate.ziyuesinicization.site/widget/tianjin-metro/287x66-grey.png
+  :alt: 翻译状态
+  :target: https://weblate.ziyuesinicization.site/engage/tianjin-metro/
+
+* Arabic
+
+    * Pigeon (pid-j) <ilikepigeons.whataboutyou@gmail.com> - 133
+    * Glossary sync (glossary:sync) <noreply-glossary-sync@weblate.org> - 8
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+
+* Chinese (Simplified Han script)
+
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 34
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 9
+    * 365KW (kyyous) <Kyyous@outlook.com> - 2
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+
+* Chinese (Traditional Han script)
+
+    * 雞湯 (john2314john) <jt151john@gmail.com> - 129
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+
+* Chinese (Traditional Han script, Hong Kong)
+
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 13
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+
+* Czech
+
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 261
+    * Glossary sync (glossary:sync) <noreply-glossary-sync@weblate.org> - 8
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+
+* English
+
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 5
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+
+* Finnish
+
+    * Glossary sync (glossary:sync) <noreply-glossary-sync@weblate.org> - 8
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * ax (ax) <ax.chill972@simplelogin.com> - 2
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+
+* French
+
+    * YouImagineEverything (YouImagineEverything) <coleadev@gmail.com> - 6
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+
+* German
+
+    * Amelia1 (Amelia1) <ameliaruf8@gmail.com> - 186
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+
+* Greek
+
+    * Glossary sync (glossary:sync) <noreply-glossary-sync@weblate.org> - 8
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+
+* Hungarian
+
+    * thattophatperson (thattophatperson) <zold.kozponthq.com@gmail.com> - 15
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+
+* Japanese
+
+    * CinderaceOTS (ShimajiroOTS) <shimajiroots@gmail.com> - 47
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 31
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+
+* Korean
+
+    * ARKSOS (imbabo) <arksos1357@gmail.com> - 116
+    * minho2011 (minho2011) <110309minho@gmail.com> - 21
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+
+* Malay
+
+    * Glossary sync (glossary:sync) <noreply-glossary-sync@weblate.org> - 8
+    * Pigeon (pid-j) <ilikepigeons.whataboutyou@gmail.com> - 3
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 1
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+
+* Polish
+
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 73
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+    * luku_ (Kurczaczki69) <lukubuku1@onet.pl> - 1
+
+* Portuguese (Brazil)
+
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+
+* Portuguese (Portugal)
+
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+
+* Russian
+
+    * Mykhailo (Mixarar) <themilan22@gmail.com> - 14
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+
+* Slovak
+
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
+
+* Turkish
+
+    * Samet Güneş (samet2821) <bensamet098@gmail.com> - 17
+    * Özgür Berk Kaya (ozgur1398_) <taf50485@gmail.com> - 7
+    * Medvídek (Medvdek2013) <jan.frabsa@student.gymspit.cz> - 3
+    * Deleted User (deleted-173) <noreply+173@weblate.org> - 1
+    * 子悦解说 (ZiYueCommentary) <ziyuecommentary@gmail.com> - 1
