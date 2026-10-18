@@ -1,3 +1,11 @@
+## 1.1.3
+
+* Fixed "Duplicate Sidings" feature may cause train configs to be emptied.
+* Added "Outbound Transfer" feature.
+* Added "Ticket Barrier (Outbound transfer)" and its Tianjin variant.
+* Added "Railway Sign (Single)".
+* General translation updates.
+
 ## 1.1.2
 
 * Fixed the wrong rendering when Metal Pole placed below a full cube.
