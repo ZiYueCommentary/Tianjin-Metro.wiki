@@ -1,3 +1,8 @@
+## 1.1.3.261117
+
+* Optimized ID generation of dynamic textures.
+* Optimized animation logic of PSD and APG Doors.
+
 ## 1.1.3
 
 * Fixed "Duplicate Sidings" feature may cause train configs to be emptied.
